@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mercu — 作曲 | 影视配乐</title>
+  <meta name="description" content="Mercu｜作曲、影视配乐、电子音乐。选段试听与联系方式。" />
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --panel: #111217;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #7c3aed; /* 紫色点缀 */
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #0b0c10 0%, #0f1020 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { position: sticky; top: 0; backdrop-filter: blur(6px); background: rgba(11,12,16,.6); border-bottom: 1px solid rgba(124,58,237,.25); z-index: 10; }
+    header .inner { display: flex; align-items: center; justify-content: space-between; max-width: 980px; margin: 0 auto; padding: 12px 24px; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 16px; opacity: .8; }
+    nav a:hover { opacity: 1; color: white; }
+    .hero { padding: 72px 24px 48px; text-align: center; }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 6vw, 44px); letter-spacing: .4px; }
+    .tagline { color: var(--muted); font-size: clamp(14px, 2.5vw, 18px); margin-bottom: 20px; }
+    .cta { display: inline-flex; gap: 12px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+    .btn.primary { background: var(--accent); color: white; }
+    .btn.ghost { border: 1px solid rgba(124,58,237,.4); color: var(--text); }
+
+    section { padding: 36px 0; }
+    section h2 { font-size: 22px; margin: 0 0 16px; }
+
+    /* 作品卡片 */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--panel); border: 1px solid rgba(255,255,255,.06); border-radius: 16px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.24); }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+    .tags { display:flex; flex-wrap: wrap; gap:6px; margin: 10px 0 8px; }
+    .tag { font-size: 12px; border: 1px solid rgba(255,255,255,.12); color: var(--muted); padding: 2px 8px; border-radius: 999px; }
+    audio { width: 100%; margin-top: 8px; }
+
+    /* 关于与联系 */
+    .about { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; }
+    .about p { margin: 0; color: #d1d5db; }
+    .contact { background: linear-gradient(135deg, rgba(124,58,237,.15), rgba(2,6,23,.2)); border: 1px solid rgba(124,58,237,.35); border-radius: 16px; padding: 16px; }
+    .contact a { color: white; }
+
+    footer { padding: 32px 0 48px; color: var(--muted); text-align: center; font-size: 13px; }
+    .small { font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="inner">
+      <div style="font-weight:700">Mercu</div>
+      <nav>
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Mercu｜作曲 · 影视配乐 · 电子音乐</h1>
+      <p class="tagline">我用声音讲故事。这里放我的作品选段、项目简介与联系方式。</p>
+      <div class="cta">
+        <a class="btn primary" href="#works">立即试听</a>
+        <a class="btn ghost" href="#contact">合作联系</a>
+      </div>
+    </section>
+
+    <section id="works" aria-labelledby="works-title">
+      <h2 id="works-title">作品选段</h2>
+      <div class="grid">
+        <!-- 卡片 1：本地音频示例。把 audio/demo1.mp3 替换成你的文件路径 -->
+        <article class="card">
+          <h3>《逐光》 Teaser</h3>
+          <div class="meta">短片配乐 · 2025</div>
+          <div class="tags">
+            <span class="tag">Hybrid</span>
+            <span class="tag">Strings</span>
+            <span class="tag">Electronics</span>
+          </div>
+          <p class="small">说明：把你的 mp3/wav 放到 <code>audio/</code> 目录，并修改下面 <code>src</code>。</p>
+          <audio controls preload="none" src="audio/demo1.mp3">
+            你的浏览器不支持音频播放。请将 <code>src</code> 换成你的文件路径。
+          </audio>
+        </article>
+
+        <!-- 卡片 2：外链示例（例如 Bilibili/YouTube/SoundCloud） -->
+        <article class="card">
+          <h3>《雨城》 Cue 03</h3>
+          <div class="meta">影视配乐 · 2024</div>
+          <div class="tags">
+            <span class="tag">Ambient</span>
+            <span class="tag">Piano</span>
+          </div>
+          <p class="small">你也可以直接放外链：
+            <a href="#" target="_blank" rel="noopener">B站/YouTube/SoundCloud</a>。
+            如需嵌入播放器，把平台提供的“嵌入代码”粘贴到此卡片内即可。
+          </p>
+        </article>
+
+        <!-- 卡片 3 -->
+        <article class="card">
+          <h3>《亲爱的怪物》致敬改编</h3>
+          <div class="meta">改编 · 2023</div>
+          <div class="tags">
+            <span class="tag">Vocal</span>
+            <span class="tag">Orchestral</span>
+          </div>
+          <p class="small">放一段你最能代表风格的作品；尽量 60–90 秒截断，方便导演快速试听。</p>
+          <audio controls preload="none" src="audio/demo2.mp3">  
+            你的浏览器不支持音频播放。
+          </audio>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">关于我</h2>
+        <p>我是 Mercu，现居印第安纳州布卢明顿，专注于影视配乐与电子音乐创作。擅长用混合编制构建情感线索，服务于叙事与画面节奏。</p>
+        <p style="margin-top:10px">代表经历：×××；获奖/放映：×××。可进行远程协作，亦可进棚录音。</p>
+      </div>
+      <aside class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" style="margin-top:0">联系合作</h2>
+        <p>邮箱：<a href="mailto:tz26@iu.edu">tz26@iu.edu</a></p>
+        <p>Phone：<a href="tel:+18129293256">+1 (812) 929‑3256</a></p>
+        <p>社交：<a href="#" target="_blank" rel="noopener">Bilibili</a> / <a href="#" target="_blank" rel="noopener">YouTube</a>
+        </p>
+      </aside>
+    </section>
+
+    <section aria-labelledby="notes-title">
+      <h2 id="notes-title">站点说明（可删除）</h2>
+      <ul>
+        <li>将你的音频文件放在项目根目录的 <code>audio/</code> 文件夹；然后修改上面 <code>&lt;audio src&gt;</code> 路径。</li>
+        <li>若放第三方平台（B站/YouTube/SoundCloud），优先使用“嵌入代码（Embed）”嵌入播放器。</li>
+        <li>每个卡片只放 60–90 秒截断，文件控制在 2–5 MB，页面加载更快。</li>
+        <li>想要自定义域名，GitHub Pages 里添加 <code>CNAME</code> 即可（后续教程里我会讲 DNS 解析）。</li>
+      </ul>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Mercu · All rights reserved
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
